@@ -6,7 +6,7 @@
 /*   By: lluzembo <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 14:45:57 by lluzembo          #+#    #+#             */
-/*   Updated: 2026/11/25 15:13:15 by lluzembo         ###   ########.fr       */
+/*   Updated: 2026/11/30 13:36:37 by lluzembo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,5 +17,7 @@
 
 void    get_char_parsed(std::string value);
 void    get_int_parsed(std::string value);
+void    get_float_parsed(std::string value);
+void    get_double_parsed(std::string value);
 
 #endif

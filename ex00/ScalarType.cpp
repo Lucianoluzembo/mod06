@@ -6,7 +6,7 @@
 /*   By: lluzembo <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 13:49:15 by lluzembo          #+#    #+#             */
-/*   Updated: 2026/11/27 08:46:22 by lluzembo         ###   ########.fr       */
+/*   Updated: 2026/11/30 15:05:52 by lluzembo         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,9 +35,23 @@ ScalarConverter::~ScalarConverter(){
 void ScalarConverter::convert(std::string value)
 {
     // convert char
+
+        if (value.empty())
+        {
+            std::cerr << "char: Impossível" << std::endl;
+            std::cerr << "int: Impossível" << std::endl;
+            std::cerr << "float: Impossível" << std::endl;
+            std::cerr << "double: Impossível" << std::endl;
+            return ;
+        }
+        
         std::cout << "char: ";
         get_char_parsed(value);
         std::cout << "int: ";
         get_int_parsed(value);
+        std::cout << "float: ";
+        get_float_parsed(value);
+        std::cout << "double: ";
+        get_double_parsed(value);
             
 }
